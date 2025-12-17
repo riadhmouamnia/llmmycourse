@@ -16,6 +16,11 @@
 # next.js
 /.next/
 /out/
+docs
+
+# claude
+.claude*
+CLAUDE.md
 
 # production
 /build
